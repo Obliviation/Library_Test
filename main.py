@@ -11,6 +11,7 @@ class Book:
 
     def search_book(self):
         print("Updated from Github")
+        print("2nd update to test pull request")
 
     def borrow_book(self):
         if self.available == True:
