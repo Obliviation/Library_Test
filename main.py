@@ -10,7 +10,7 @@ class Book:
         Book.next_id += 1
 
     def search_book(self):
-        pass
+        print("Updated from Github")
 
     def borrow_book(self):
         if self.available == True:
