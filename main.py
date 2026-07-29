@@ -9,6 +9,9 @@ class Book:
         self.book_id = Book.next_id
         Book.next_id += 1
 
+    def search_book(self):
+        pass
+
     def borrow_book(self):
         if self.available == True:
             self.available = False
